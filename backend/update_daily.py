@@ -142,6 +142,11 @@ def update_nhl(s3, bucket, pick_daily=True):
     player_dict = {}
     for player_id, player_data in roster_players.items():
         name = get_player_name(player_data, player_id, name_counts)
+        
+        if "sweaterNumber" not in player_data: # Missing information
+            print(f"Skipped {name}: missing number")
+            continue
+
         player_dict[name] = {
             "team": player_data["team"],
             "division": TEAM_DIVISIONS_CONFERENCES[player_data["team"]][0],
