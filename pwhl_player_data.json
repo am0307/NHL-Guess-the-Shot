@@ -1,57 +1,6 @@
 {
-    "updated": "2026-11-27",
+    "updated": "2026-12-04",
     "players": {
-        "Abbey Levy": {
-            "team": "SJ",
-            "number": 39,
-            "nation": "USA",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Abbey Murphy": {
-            "team": "SEA",
-            "number": 18,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Abby Cook": {
-            "team": "VGS",
-            "number": 19,
-            "nation": "CAN",
-            "age": 28,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Abby Hustler": {
             "team": "HAM",
             "number": 74,
@@ -96,12 +45,12 @@
             "results": {
                 "1": 1,
                 "2": 5,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 1,
                 "X": 1,
-                "total_guesses": 8
+                "total_guesses": 9
             }
         },
         "Aerin Frankel": {
@@ -146,14 +95,14 @@
             "conference": "Western",
             "id": 8118077,
             "results": {
-                "1": 1,
+                "1": 2,
                 "2": 1,
-                "3": 1,
+                "3": 2,
                 "4": 1,
                 "5": 0,
                 "6": 1,
                 "X": 0,
-                "total_guesses": 5
+                "total_guesses": 7
             }
         },
         "Alexa Vasko": {
@@ -190,28 +139,11 @@
                 "total_guesses": 0
             }
         },
-        "Alexie Guay": {
-            "team": "VAN",
-            "number": 42,
+        "Alice Philbert": {
+            "team": "DET",
+            "number": 32,
             "nation": "CAN",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Alexis Petford": {
-            "team": "VGS",
-            "number": 24,
-            "nation": "CAN",
-            "age": 22,
+            "age": 30,
             "conference": "Western",
             "results": {
                 "1": 0,
@@ -236,27 +168,10 @@
                 "2": 2,
                 "3": 0,
                 "4": 2,
-                "5": 1,
+                "5": 2,
                 "6": 1,
                 "X": 3,
-                "total_guesses": 9
-            }
-        },
-        "Allie Munroe": {
-            "team": "TOR",
-            "number": 12,
-            "nation": "CAN",
-            "age": 29,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "total_guesses": 10
             }
         },
         "Allyson Simpson": {
@@ -264,23 +179,6 @@
             "number": 20,
             "nation": "USA",
             "age": 25,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Alyssa Regalado": {
-            "team": "TOR",
-            "number": 21,
-            "nation": "CAN",
-            "age": 22,
             "conference": "Eastern",
             "results": {
                 "1": 0,
@@ -344,23 +242,6 @@
                 "total_guesses": 0
             }
         },
-        "Aneta Tejralová": {
-            "team": "SEA",
-            "number": 2,
-            "nation": "CZE",
-            "age": 30,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Ann-Renée Desbiens": {
             "team": "MTL",
             "number": 35,
@@ -412,148 +293,12 @@
                 "total_guesses": 0
             }
         },
-        "Anna Segedi": {
-            "team": "VAN",
-            "number": 51,
-            "nation": "USA",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Anna Shokhina": {
             "team": "HAM",
             "number": 97,
             "nation": "RUS",
             "age": 29,
             "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Anna Wilgren": {
-            "team": "SEA",
-            "number": 5,
-            "nation": "USA",
-            "age": 27,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Annalise Wong": {
-            "team": "OTT",
-            "number": 13,
-            "nation": "CAN",
-            "age": 23,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Anne Cherkowski": {
-            "team": "SJ",
-            "number": 24,
-            "nation": "CAN",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Anneke Rankila": {
-            "team": "HAM",
-            "number": 15,
-            "nation": "USA",
-            "age": 27,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Ashley Messier": {
-            "team": "VAN",
-            "number": 14,
-            "nation": "CAN",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Ashton Bell": {
-            "team": "VAN",
-            "number": 21,
-            "nation": "CAN",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Ava Rinker": {
-            "team": "SJ",
-            "number": 8,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Western",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -591,13 +336,13 @@
             "id": 8467387,
             "results": {
                 "1": 0,
-                "2": 2,
-                "3": 3,
+                "2": 3,
+                "3": 5,
                 "4": 2,
-                "5": 0,
+                "5": 1,
                 "6": 0,
-                "X": 0,
-                "total_guesses": 7
+                "X": 1,
+                "total_guesses": 12
             }
         },
         "Britta Curl-Salemme": {
@@ -611,11 +356,11 @@
                 "1": 0,
                 "2": 3,
                 "3": 1,
-                "4": 2,
+                "4": 3,
                 "5": 0,
-                "6": 1,
+                "6": 2,
                 "X": 5,
-                "total_guesses": 12
+                "total_guesses": 14
             }
         },
         "Brooke Becker": {
@@ -624,74 +369,6 @@
             "nation": "USA",
             "age": 24,
             "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Brooke Bryant": {
-            "team": "SJ",
-            "number": 17,
-            "nation": "USA",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Brooke Disher": {
-            "team": "TOR",
-            "number": 28,
-            "nation": "CAN",
-            "age": 22,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Brooke Hobson": {
-            "team": "OTT",
-            "number": 11,
-            "nation": "CAN",
-            "age": 27,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Brooke McQuigge": {
-            "team": "OTT",
-            "number": 27,
-            "nation": "CAN",
-            "age": 26,
-            "conference": "Eastern",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -737,23 +414,6 @@
                 "total_guesses": 0
             }
         },
-        "Carly Jackson": {
-            "team": "SEA",
-            "number": 70,
-            "nation": "CAN",
-            "age": 29,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Casey Borgiel": {
             "team": "DET",
             "number": 13,
@@ -779,14 +439,14 @@
             "conference": "Eastern",
             "id": 8022111,
             "results": {
-                "1": 0,
+                "1": 1,
                 "2": 0,
                 "3": 3,
                 "4": 0,
                 "5": 1,
                 "6": 0,
-                "X": 0,
-                "total_guesses": 4
+                "X": 1,
+                "total_guesses": 6
             }
         },
         "Catherine Dubois": {
@@ -811,40 +471,6 @@
             "number": 3,
             "nation": "USA",
             "age": 27,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Celina Haider": {
-            "team": "NY",
-            "number": 34,
-            "nation": "DEU",
-            "age": 26,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Chavonne Truter": {
-            "team": "SEA",
-            "number": 10,
-            "nation": "CAN",
-            "age": 24,
             "conference": "Western",
             "results": {
                 "1": 0,
@@ -891,114 +517,12 @@
                 "total_guesses": 0
             }
         },
-        "Claire Dalton": {
-            "team": "TOR",
-            "number": 42,
-            "nation": "CAN",
-            "age": 26,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Clara Van Wieren": {
-            "team": "TOR",
-            "number": 25,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Clara Yuhn": {
             "team": "MIN",
             "number": 9,
             "nation": "USA",
             "age": 22,
             "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Corinne Schroeder": {
-            "team": "SJ",
-            "number": 30,
-            "nation": "CAN",
-            "age": 27,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Daniela Pejšová": {
-            "team": "SJ",
-            "number": 55,
-            "nation": "CZE",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Danielle Serdachny": {
-            "team": "SEA",
-            "number": 92,
-            "nation": "CAN",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Dara Greig": {
-            "team": "OTT",
-            "number": 77,
-            "nation": "CAN",
-            "age": 25,
-            "conference": "Eastern",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -1036,13 +560,13 @@
             "id": 8001846,
             "results": {
                 "1": 0,
-                "2": 2,
+                "2": 3,
                 "3": 1,
                 "4": 1,
                 "5": 1,
                 "6": 2,
                 "X": 1,
-                "total_guesses": 8
+                "total_guesses": 9
             }
         },
         "Dayle Ross": {
@@ -1051,23 +575,6 @@
             "nation": "CAN",
             "age": 23,
             "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Dominika Lásková": {
-            "team": "VAN",
-            "number": 96,
-            "nation": "CZE",
-            "age": 29,
-            "conference": "Western",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -1147,40 +654,6 @@
                 "total_guesses": 0
             }
         },
-        "Ella Shelton": {
-            "team": "TOR",
-            "number": 17,
-            "nation": "CAN",
-            "age": 28,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Ellie Kaiser": {
-            "team": "MIN",
-            "number": 20,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Elyssa Biederman": {
             "team": "HAM",
             "number": 8,
@@ -1198,111 +671,9 @@
                 "total_guesses": 0
             }
         },
-        "Emerance Maschmeyer": {
-            "team": "VAN",
-            "number": 38,
-            "nation": "CAN",
-            "age": 32,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Emerson Jarvis": {
-            "team": "SEA",
-            "number": 12,
-            "nation": "CAN",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Emily Brown": {
-            "team": "SEA",
-            "number": 11,
-            "nation": "USA",
-            "age": 27,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Emily Clark": {
             "team": "HAM",
             "number": 26,
-            "nation": "CAN",
-            "age": 30,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Emily Zumwinkle": {
-            "team": "SEA",
-            "number": 6,
-            "nation": "USA",
-            "age": 23,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Emma Gentry": {
-            "team": "TOR",
-            "number": 20,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Emma Greco": {
-            "team": "OTT",
-            "number": 25,
             "nation": "CAN",
             "age": 31,
             "conference": "Eastern",
@@ -1334,45 +705,11 @@
                 "total_guesses": 0
             }
         },
-        "Emma Nuutinen": {
-            "team": "SEA",
-            "number": 61,
-            "nation": "FIN",
-            "age": 29,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Emma Peschel": {
             "team": "NY",
             "number": 7,
             "nation": "USA",
             "age": 22,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Emma Woods": {
-            "team": "TOR",
-            "number": 67,
-            "nation": "CAN",
-            "age": 30,
             "conference": "Eastern",
             "results": {
                 "1": 0,
@@ -1419,165 +756,12 @@
                 "total_guesses": 0
             }
         },
-        "Erin Ambrose": {
-            "team": "VGS",
-            "number": 23,
-            "nation": "CAN",
-            "age": 32,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Evelyne Blais-Savoie": {
-            "team": "SJ",
-            "number": 6,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Fanuza Kadirova": {
-            "team": "OTT",
-            "number": 71,
-            "nation": "RUS",
-            "age": 28,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Gabbie Hughes": {
-            "team": "OTT",
-            "number": 17,
-            "nation": "USA",
-            "age": 27,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Gabriella Durante": {
-            "team": "SEA",
-            "number": 1,
-            "nation": "CAN",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Gabrielle David": {
-            "team": "SEA",
-            "number": 8,
-            "nation": "CAN",
-            "age": 27,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Georgia Schiff": {
-            "team": "DET",
-            "number": 2,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Grace Campbell": {
-            "team": "TOR",
-            "number": 31,
-            "nation": "USA",
-            "age": 23,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Grace Dwyer": {
             "team": "BOS",
             "number": 4,
             "nation": "USA",
             "age": 22,
             "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Grace Elliott": {
-            "team": "SEA",
-            "number": 26,
-            "nation": "CAN",
-            "age": 23,
-            "conference": "Western",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -1617,62 +801,11 @@
                 "1": 0,
                 "2": 0,
                 "3": 1,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 1
-            }
-        },
-        "Gracie Gilkyson": {
-            "team": "SEA",
-            "number": 77,
-            "nation": "CAN",
-            "age": 23,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Gwyneth Philips": {
-            "team": "OTT",
-            "number": 33,
-            "nation": "USA",
-            "age": 26,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Hadley Hartmetz": {
-            "team": "SJ",
-            "number": 78,
-            "nation": "USA",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "4": 2,
+                "5": 1,
+                "6": 1,
+                "X": 2,
+                "total_guesses": 7
             }
         },
         "Hailey MacLeod": {
@@ -1702,29 +835,12 @@
             "results": {
                 "1": 0,
                 "2": 2,
-                "3": 0,
+                "3": 1,
                 "4": 2,
                 "5": 0,
-                "6": 1,
+                "6": 2,
                 "X": 0,
-                "total_guesses": 5
-            }
-        },
-        "Hanna Baskin": {
-            "team": "TOR",
-            "number": 10,
-            "nation": "USA",
-            "age": 23,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "total_guesses": 7
             }
         },
         "Hannah Bilka": {
@@ -1732,57 +848,6 @@
             "number": 19,
             "nation": "USA",
             "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Hannah Miller": {
-            "team": "VAN",
-            "number": 34,
-            "nation": "CAN",
-            "age": 30,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Hannah Murphy": {
-            "team": "SEA",
-            "number": 83,
-            "nation": "CAN",
-            "age": 23,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Hayley Scamurra": {
-            "team": "VGS",
-            "number": 16,
-            "nation": "USA",
-            "age": 31,
             "conference": "Western",
             "results": {
                 "1": 0,
@@ -1803,14 +868,14 @@
             "conference": "Western",
             "id": 8635468,
             "results": {
-                "1": 2,
-                "2": 4,
+                "1": 3,
+                "2": 5,
                 "3": 3,
                 "4": 1,
                 "5": 2,
                 "6": 1,
                 "X": 3,
-                "total_guesses": 16
+                "total_guesses": 18
             }
         },
         "Hope Walinski": {
@@ -1818,57 +883,6 @@
             "number": 30,
             "nation": "USA",
             "age": 23,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Issy Wunder": {
-            "team": "VGS",
-            "number": 18,
-            "nation": "CAN",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Izzy Daniel": {
-            "team": "VAN",
-            "number": 8,
-            "nation": "USA",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Jada Habisch": {
-            "team": "VGS",
-            "number": 52,
-            "nation": "USA",
-            "age": 24,
             "conference": "Western",
             "results": {
                 "1": 0,
@@ -1949,57 +963,6 @@
                 "total_guesses": 0
             }
         },
-        "Jamie Lee Rattray": {
-            "team": "TOR",
-            "number": 47,
-            "nation": "CAN",
-            "age": 34,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Jamie Nelson": {
-            "team": "TOR",
-            "number": 9,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Jane Kuehl": {
-            "team": "TOR",
-            "number": 7,
-            "nation": "USA",
-            "age": 23,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Jenn Gardiner": {
             "team": "VAN",
             "number": 12,
@@ -2009,30 +972,13 @@
             "id": 8047298,
             "results": {
                 "1": 0,
-                "2": 0,
+                "2": 2,
                 "3": 0,
                 "4": 0,
                 "5": 0,
                 "6": 0,
-                "X": 1,
-                "total_guesses": 1
-            }
-        },
-        "Jenna Buglioni": {
-            "team": "OTT",
-            "number": 10,
-            "nation": "CAN",
-            "age": 24,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 2,
+                "total_guesses": 4
             }
         },
         "Jenna Goodwin": {
@@ -2111,31 +1057,14 @@
             "conference": "Eastern",
             "id": 8895341,
             "results": {
-                "1": 1,
+                "1": 2,
                 "2": 1,
                 "3": 3,
                 "4": 0,
                 "5": 1,
                 "6": 1,
-                "X": 0,
-                "total_guesses": 7
-            }
-        },
-        "Jessie McPherson": {
-            "team": "TOR",
-            "number": 91,
-            "nation": "CAN",
-            "age": 23,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 1,
+                "total_guesses": 9
             }
         },
         "Jill Saulnier": {
@@ -2144,74 +1073,6 @@
             "nation": "CAN",
             "age": 34,
             "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Jocelyne Larocque": {
-            "team": "OTT",
-            "number": 3,
-            "nation": "CAN",
-            "age": 38,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Jordan Ray": {
-            "team": "OTT",
-            "number": 19,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Josefin Bouveng": {
-            "team": "VGS",
-            "number": 11,
-            "nation": "SWE",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Jules Constantinople": {
-            "team": "VAN",
-            "number": 41,
-            "nation": "USA",
-            "age": 23,
-            "conference": "Western",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -2233,114 +1094,12 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
-                "4": 0,
+                "3": 1,
+                "4": 1,
                 "5": 0,
-                "6": 0,
+                "6": 1,
                 "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Julia Minotti": {
-            "team": "SEA",
-            "number": 73,
-            "nation": "CAN",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Julia Nearis": {
-            "team": "VAN",
-            "number": 10,
-            "nation": "USA",
-            "age": 27,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Justine Reyes": {
-            "team": "SJ",
-            "number": 14,
-            "nation": "USA",
-            "age": 29,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "KK Harvey": {
-            "team": "VAN",
-            "number": 4,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Kaitlyn O'Donohoe": {
-            "team": "VGS",
-            "number": 61,
-            "nation": "USA",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Kaitlyn Ross": {
-            "team": "OTT",
-            "number": 32,
-            "nation": "CAN",
-            "age": 25,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "total_guesses": 3
             }
         },
         "Kaley Doyle": {
@@ -2348,23 +1107,6 @@
             "number": 39,
             "nation": "USA",
             "age": 25,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Kali Flanagan": {
-            "team": "TOR",
-            "number": 6,
-            "nation": "USA",
-            "age": 31,
             "conference": "Eastern",
             "results": {
                 "1": 0,
@@ -2394,80 +1136,12 @@
                 "total_guesses": 0
             }
         },
-        "Kateřina Mrázová": {
-            "team": "OTT",
-            "number": 16,
-            "nation": "CZE",
-            "age": 34,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Kati Tabin": {
             "team": "MTL",
             "number": 9,
             "nation": "CAN",
             "age": 29,
             "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Katie Desa": {
-            "team": "VAN",
-            "number": 37,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Katina Duscio": {
-            "team": "SJ",
-            "number": 11,
-            "nation": "CAN",
-            "age": 23,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Katy Knoll": {
-            "team": "VGS",
-            "number": 6,
-            "nation": "USA",
-            "age": 25,
-            "conference": "Western",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -2505,47 +1179,13 @@
             "id": 8357292,
             "results": {
                 "1": 1,
-                "2": 1,
+                "2": 2,
                 "3": 3,
-                "4": 0,
+                "4": 1,
                 "5": 1,
                 "6": 0,
-                "X": 1,
-                "total_guesses": 7
-            }
-        },
-        "Kendall Butze": {
-            "team": "VGS",
-            "number": 17,
-            "nation": "USA",
-            "age": 23,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Kendall Cooper": {
-            "team": "VGS",
-            "number": 4,
-            "nation": "CAN",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 2,
+                "total_guesses": 10
             }
         },
         "Kendall Coyne Schofield": {
@@ -2558,80 +1198,12 @@
             "results": {
                 "1": 0,
                 "2": 1,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "X": 0,
-                "total_guesses": 1
-            }
-        },
-        "Kendra Woodland": {
-            "team": "OTT",
-            "number": 70,
-            "nation": "CAN",
-            "age": 26,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Kendra Zuchotzki": {
-            "team": "DET",
-            "number": 6,
-            "nation": "CAN",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Kennedy Bobyck": {
-            "team": "SJ",
-            "number": 95,
-            "nation": "CAN",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Kiara Zanon": {
-            "team": "TOR",
-            "number": 11,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "total_guesses": 2
             }
         },
         "Kira Juodikis": {
@@ -2640,23 +1212,6 @@
             "nation": "CAN",
             "age": 23,
             "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Kirsten Simms": {
-            "team": "TOR",
-            "number": 27,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Eastern",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -2685,57 +1240,6 @@
                 "total_guesses": 0
             }
         },
-        "Kristen Campbell": {
-            "team": "VAN",
-            "number": 50,
-            "nation": "CAN",
-            "age": 28,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Kristin Della Rovere": {
-            "team": "SJ",
-            "number": 19,
-            "nation": "CAN",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Kristin O'Neill": {
-            "team": "SJ",
-            "number": 43,
-            "nation": "CAN",
-            "age": 28,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Kristýna Kaltounková": {
             "team": "NY",
             "number": 98,
@@ -2744,65 +1248,14 @@
             "conference": "Eastern",
             "id": 8670338,
             "results": {
-                "1": 1,
+                "1": 2,
                 "2": 1,
-                "3": 0,
-                "4": 2,
-                "5": 1,
+                "3": 1,
+                "4": 3,
+                "5": 2,
                 "6": 0,
                 "X": 0,
-                "total_guesses": 5
-            }
-        },
-        "Kyla Josifovic": {
-            "team": "DET",
-            "number": 16,
-            "nation": "CAN",
-            "age": 23,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Lacey Eden": {
-            "team": "VGS",
-            "number": 67,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Laila Edwards": {
-            "team": "SJ",
-            "number": 10,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "total_guesses": 9
             }
         },
         "Lara Beecher": {
@@ -2810,23 +1263,6 @@
             "number": 10,
             "nation": "USA",
             "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Laura Fuoco": {
-            "team": "VAN",
-            "number": 9,
-            "nation": "CAN",
-            "age": 23,
             "conference": "Western",
             "results": {
                 "1": 0,
@@ -2865,30 +1301,13 @@
             "id": 8880896,
             "results": {
                 "1": 1,
-                "2": 0,
-                "3": 4,
-                "4": 1,
-                "5": 1,
+                "2": 1,
+                "3": 6,
+                "4": 4,
+                "5": 2,
                 "6": 0,
-                "X": 0,
-                "total_guesses": 7
-            }
-        },
-        "Lauren Bench": {
-            "team": "VGS",
-            "number": 37,
-            "nation": "USA",
-            "age": 29,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 1,
+                "total_guesses": 15
             }
         },
         "Lauren Bernard": {
@@ -2896,23 +1315,6 @@
             "number": 16,
             "nation": "USA",
             "age": 25,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Lauren Messier": {
-            "team": "TOR",
-            "number": 16,
-            "nation": "CAN",
-            "age": 23,
             "conference": "Eastern",
             "results": {
                 "1": 0,
@@ -2959,79 +1361,11 @@
                 "total_guesses": 0
             }
         },
-        "Lexie Adzija": {
-            "team": "SEA",
-            "number": 78,
-            "nation": "CAN",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Lilli Welcke": {
             "team": "MIN",
-            "number": 25,
+            "number": 23,
             "nation": "DEU",
             "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Lily Delianedis": {
-            "team": "SEA",
-            "number": 7,
-            "nation": "USA",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Lily Shannon": {
-            "team": "SJ",
-            "number": 12,
-            "nation": "USA",
-            "age": 23,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Lily Yovetich": {
-            "team": "VGS",
-            "number": 14,
-            "nation": "CAN",
-            "age": 25,
             "conference": "Western",
             "results": {
                 "1": 0,
@@ -3078,79 +1412,11 @@
                 "total_guesses": 0
             }
         },
-        "Logan Angers": {
-            "team": "VGS",
-            "number": 35,
-            "nation": "CAN",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Loren Gabel": {
             "team": "BOS",
             "number": 18,
             "nation": "CAN",
             "age": 29,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Lucy Morgan": {
-            "team": "HAM",
-            "number": 32,
-            "nation": "USA",
-            "age": 25,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Lyndie Lobdell": {
-            "team": "SEA",
-            "number": 24,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Lyndsy Acheson": {
-            "team": "OTT",
-            "number": 42,
-            "nation": "CAN",
-            "age": 23,
             "conference": "Eastern",
             "results": {
                 "1": 0,
@@ -3180,27 +1446,10 @@
                 "total_guesses": 0
             }
         },
-        "Maddi Wheeler": {
-            "team": "SJ",
-            "number": 28,
-            "nation": "CAN",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Maddie Posick": {
             "team": "MIN",
             "number": 16,
-            "nation": "BLR",
+            "nation": "USA",
             "age": 27,
             "conference": "Western",
             "results": {
@@ -3248,80 +1497,12 @@
                 "total_guesses": 0
             }
         },
-        "Madison Mashuga": {
-            "team": "OTT",
-            "number": 22,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Madison Samoskevich": {
-            "team": "VAN",
-            "number": 7,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Mae Batherson": {
-            "team": "VGS",
-            "number": 12,
-            "nation": "CAN",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Maeve Kelly": {
             "team": "BOS",
             "number": 24,
             "nation": "USA",
             "age": 22,
             "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Maggie Connors": {
-            "team": "SJ",
-            "number": 22,
-            "nation": "CAN",
-            "age": 26,
-            "conference": "Western",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -3384,57 +1565,6 @@
                 "total_guesses": 0
             }
         },
-        "Mannon McMahon": {
-            "team": "VAN",
-            "number": 19,
-            "nation": "USA",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Marah Wagner": {
-            "team": "SEA",
-            "number": 66,
-            "nation": "USA",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Mariah Keopple": {
-            "team": "SJ",
-            "number": 2,
-            "nation": "USA",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Marie-Philip Poulin": {
             "team": "MTL",
             "number": 29,
@@ -3443,116 +1573,14 @@
             "conference": "Eastern",
             "id": 8056057,
             "results": {
-                "1": 2,
+                "1": 4,
                 "2": 2,
-                "3": 1,
-                "4": 0,
+                "3": 2,
+                "4": 2,
                 "5": 2,
                 "6": 0,
                 "X": 0,
-                "total_guesses": 7
-            }
-        },
-        "Marlène Boissonnault": {
-            "team": "MIN",
-            "number": 1,
-            "nation": "CAN",
-            "age": 29,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Maureen Murphy": {
-            "team": "VGS",
-            "number": 21,
-            "nation": "USA",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Maya Labad": {
-            "team": "VGS",
-            "number": 77,
-            "nation": "CAN",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Mckenna Van Gelder": {
-            "team": "SJ",
-            "number": 76,
-            "nation": "CAN",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Meadow Carman": {
-            "team": "VAN",
-            "number": 2,
-            "nation": "CAN",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Megan Carter": {
-            "team": "VGS",
-            "number": 27,
-            "nation": "CAN",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "total_guesses": 12
             }
         },
         "Megan Keller": {
@@ -3563,31 +1591,14 @@
             "conference": "Eastern",
             "id": 8107430,
             "results": {
-                "1": 3,
-                "2": 1,
-                "3": 3,
+                "1": 6,
+                "2": 2,
+                "3": 5,
                 "4": 2,
                 "5": 0,
                 "6": 1,
-                "X": 0,
-                "total_guesses": 10
-            }
-        },
-        "Megan McKay": {
-            "team": "SJ",
-            "number": 3,
-            "nation": "USA",
-            "age": 23,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 1,
+                "total_guesses": 17
             }
         },
         "Megan Warrener": {
@@ -3692,40 +1703,6 @@
                 "total_guesses": 0
             }
         },
-        "Mikyla Grant-Mentis": {
-            "team": "SEA",
-            "number": 13,
-            "nation": "CAN",
-            "age": 28,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Millie Rose Sirum": {
-            "team": "SJ",
-            "number": 46,
-            "nation": "NOR",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Mya Vaslet": {
             "team": "HAM",
             "number": 92,
@@ -3760,113 +1737,11 @@
                 "total_guesses": 0
             }
         },
-        "Naomi Boucher": {
-            "team": "NY",
-            "number": 17,
-            "nation": "CAN",
-            "age": 23,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Nara Elia": {
-            "team": "MIN",
-            "number": 24,
-            "nation": "CAN",
-            "age": 27,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Natalie Buchbinder": {
             "team": "MIN",
             "number": 22,
             "nation": "USA",
             "age": 27,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Natalie Snodgrass": {
-            "team": "VGS",
-            "number": 9,
-            "nation": "USA",
-            "age": 27,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Natalie Spooner": {
-            "team": "TOR",
-            "number": 24,
-            "nation": "CAN",
-            "age": 36,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Natálie Mlýnková": {
-            "team": "SJ",
-            "number": 96,
-            "nation": "CZE",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Neena Brick": {
-            "team": "SEA",
-            "number": 17,
-            "nation": "CAN",
-            "age": 23,
             "conference": "Western",
             "results": {
                 "1": 0,
@@ -3913,46 +1788,12 @@
                 "total_guesses": 0
             }
         },
-        "Nicole Hensley": {
-            "team": "VGS",
-            "number": 29,
-            "nation": "USA",
-            "age": 32,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Nicole Vallario": {
             "team": "NY",
             "number": 11,
             "nation": "CHE",
             "age": 25,
             "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Noemi Neubauerová": {
-            "team": "SEA",
-            "number": 28,
-            "nation": "CZE",
-            "age": 26,
-            "conference": "Western",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -4032,23 +1873,6 @@
                 "total_guesses": 0
             }
         },
-        "Raygan Kirk": {
-            "team": "TOR",
-            "number": 1,
-            "nation": "CAN",
-            "age": 25,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Rebecca Leslie": {
             "team": "OTT",
             "number": 37,
@@ -4060,62 +1884,11 @@
                 "1": 0,
                 "2": 1,
                 "3": 0,
-                "4": 3,
+                "4": 4,
                 "5": 2,
                 "6": 2,
                 "X": 2,
-                "total_guesses": 10
-            }
-        },
-        "Reichen Kirchmair": {
-            "team": "SJ",
-            "number": 91,
-            "nation": "CAN",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Renata Fast": {
-            "team": "TOR",
-            "number": 14,
-            "nation": "CAN",
-            "age": 32,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Rhea Hicks": {
-            "team": "SJ",
-            "number": 9,
-            "nation": "CAN",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "total_guesses": 11
             }
         },
         "Riley Brengman": {
@@ -4124,40 +1897,6 @@
             "nation": "USA",
             "age": 24,
             "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Ronja Savolainen": {
-            "team": "OTT",
-            "number": 88,
-            "nation": "FIN",
-            "age": 28,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Rory Guilday": {
-            "team": "SJ",
-            "number": 5,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Western",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -4190,57 +1929,6 @@
             "team": "MTL",
             "number": 5,
             "nation": "CAN",
-            "age": 28,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Sandra Abstreiter": {
-            "team": "SJ",
-            "number": 35,
-            "nation": "DEU",
-            "age": 28,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Sanni Ahola": {
-            "team": "OTT",
-            "number": 1,
-            "nation": "FIN",
-            "age": 26,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Sara Hjalmarsson": {
-            "team": "TOR",
-            "number": 19,
-            "nation": "SWE",
             "age": 28,
             "conference": "Eastern",
             "results": {
@@ -4296,14 +1984,14 @@
             "conference": "Eastern",
             "id": 8919385,
             "results": {
-                "1": 1,
+                "1": 2,
                 "2": 3,
-                "3": 1,
+                "3": 3,
                 "4": 1,
                 "5": 0,
                 "6": 1,
                 "X": 3,
-                "total_guesses": 10
+                "total_guesses": 13
             }
         },
         "Sarah Nurse": {
@@ -4314,48 +2002,14 @@
             "conference": "Western",
             "id": 8256417,
             "results": {
-                "1": 4,
+                "1": 5,
                 "2": 0,
                 "3": 1,
-                "4": 0,
+                "4": 1,
                 "5": 0,
                 "6": 0,
-                "X": 0,
-                "total_guesses": 5
-            }
-        },
-        "Sarah Wozniewicz": {
-            "team": "OTT",
-            "number": 23,
-            "nation": "CAN",
-            "age": 23,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Saskia Maurer": {
-            "team": "VGS",
-            "number": 92,
-            "nation": "CHE",
-            "age": 25,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 1,
+                "total_guesses": 8
             }
         },
         "Sena Catterall": {
@@ -4396,7 +2050,7 @@
             "team": "DET",
             "number": 27,
             "nation": "USA",
-            "age": 32,
+            "age": 33,
             "conference": "Western",
             "results": {
                 "1": 0,
@@ -4443,23 +2097,6 @@
                 "total_guesses": 0
             }
         },
-        "Sloane Matthews": {
-            "team": "SJ",
-            "number": 20,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Sophie Jaques": {
             "team": "VAN",
             "number": 16,
@@ -4469,13 +2106,13 @@
             "id": 8430154,
             "results": {
                 "1": 3,
-                "2": 0,
+                "2": 1,
                 "3": 1,
                 "4": 0,
                 "5": 1,
                 "6": 0,
                 "X": 4,
-                "total_guesses": 9
+                "total_guesses": 10
             }
         },
         "Sophie Shirley": {
@@ -4484,23 +2121,6 @@
             "nation": "CAN",
             "age": 27,
             "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Stephanie Bourque": {
-            "team": "SJ",
-            "number": 77,
-            "nation": "CAN",
-            "age": 22,
-            "conference": "Western",
             "results": {
                 "1": 0,
                 "2": 0,
@@ -4563,57 +2183,6 @@
                 "total_guesses": 0
             }
         },
-        "Sydney Healey": {
-            "team": "VGS",
-            "number": 93,
-            "nation": "CAN",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Sydney Langseth": {
-            "team": "VGS",
-            "number": 71,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Sydney Morrow": {
-            "team": "SEA",
-            "number": 32,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Tamara Giaquinto": {
             "team": "MTL",
             "number": 12,
@@ -4639,14 +2208,14 @@
             "conference": "Western",
             "id": 8316790,
             "results": {
-                "1": 1,
+                "1": 2,
                 "2": 0,
                 "3": 2,
                 "4": 0,
-                "5": 0,
+                "5": 1,
                 "6": 0,
-                "X": 2,
-                "total_guesses": 5
+                "X": 5,
+                "total_guesses": 10
             }
         },
         "Taylor Girard": {
@@ -4671,142 +2240,6 @@
             "number": 22,
             "nation": "USA",
             "age": 28,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Taylor Otremba": {
-            "team": "OTT",
-            "number": 24,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Tereza Pištěková": {
-            "team": "OTT",
-            "number": 34,
-            "nation": "CZE",
-            "age": 21,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Tereza Vanišová": {
-            "team": "VAN",
-            "number": 13,
-            "nation": "CZE",
-            "age": 30,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Tessa Janecke": {
-            "team": "VGS",
-            "number": 22,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Thea Johansson": {
-            "team": "VAN",
-            "number": 23,
-            "nation": "SWE",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Theresa Schafzahl": {
-            "team": "SEA",
-            "number": 37,
-            "nation": "AUT",
-            "age": 26,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Tia Chan": {
-            "team": "SJ",
-            "number": 88,
-            "nation": "CAN",
-            "age": 24,
-            "conference": "Western",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Tory Mariano": {
-            "team": "OTT",
-            "number": 4,
-            "nation": "USA",
-            "age": 23,
             "conference": "Eastern",
             "results": {
                 "1": 0,
@@ -4870,40 +2303,6 @@
                 "total_guesses": 0
             }
         },
-        "Vita Poniatovskaia": {
-            "team": "OTT",
-            "number": 21,
-            "nation": "RUS",
-            "age": 23,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Vivian Jungels": {
-            "team": "OTT",
-            "number": 20,
-            "nation": "USA",
-            "age": 23,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Zoe Boyd": {
             "team": "HAM",
             "number": 3,
@@ -4954,33 +2353,32 @@
                 "X": 0,
                 "total_guesses": 0
             }
-        },
-        "Émilie Lavoie": {
-            "team": "MTL",
-            "number": 98,
-            "nation": "CAN",
-            "age": 25,
-            "conference": "Eastern",
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
         }
     },
     "unused_daily_players": [
+        "Abby Roque",
+        "Alex Carpenter",
+        "Alina Müller",
         "Brianne Jenner",
-        "Laura Stacey",
-        "Grace Zumwinkle",
+        "Britta Curl-Salemme",
+        "Casey O'Brien",
+        "Daryl Watts",
+        "Haley Winn",
+        "Hilary Knight",
         "Jenn Gardiner",
-        "Kendall Coyne Schofield"
+        "Jessie Eldridge",
+        "Kelly Pannek",
+        "Kendall Coyne Schofield",
+        "Kristýna Kaltounková",
+        "Laura Stacey",
+        "Megan Keller",
+        "Rebecca Leslie",
+        "Sarah Fillier",
+        "Sarah Nurse",
+        "Sophie Jaques",
+        "Taylor Fox"
     ],
-    "daily_name": "Megan Keller",
+    "daily_name": "Marie-Philip Poulin",
     "daily_history": {
         "1": "Hilary Knight",
         "2": "Britta Curl-Salemme",
@@ -4997,10 +2395,16 @@
         "13": "Kristýna Kaltounková",
         "14": "Daryl Watts",
         "15": "Jessie Eldridge",
-        "16": "Julia Gosling",
-        "17": "Casey O'Brien",
-        "18": "Alina Müller",
-        "19": "Megan Keller"
+        "16": "Casey O'Brien",
+        "17": "Alina Müller",
+        "18": "Megan Keller",
+        "19": "Laura Stacey",
+        "20": "Jenn Gardiner",
+        "21": "Brianne Jenner",
+        "22": "Kendall Coyne Schofield",
+        "23": "Grace Zumwinkle",
+        "24": "Julia Gosling",
+        "25": "Marie-Philip Poulin"
     },
     "video_sources": {
         "Abby Roque": {

@@ -1,5 +1,5 @@
 {
-    "updated": "2026-11-27",
+    "updated": "2026-12-04",
     "players": {
         "A.J. Greer": {
             "team": "ANA",
@@ -375,8 +375,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 2,
+                "total_guesses": 2
             }
         },
         "Akira Schmid": {
@@ -426,7 +426,7 @@
             "division": "Metro",
             "number": 12,
             "nation": "LVA",
-            "age": 18,
+            "age": 19,
             "conference": "Eastern",
             "id": 8485957,
             "results": {
@@ -480,8 +480,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 3
+                "X": 3,
+                "total_guesses": 4
             }
         },
         "Aleksanteri Kaskimaki": {
@@ -517,13 +517,13 @@
                 "1": 0,
                 "2": 0,
                 "3": 1,
-                "4": 0,
+                "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 3,
+                "total_guesses": 5
             }
         },
         "Alex Formenton": {
@@ -673,6 +673,27 @@
                 "total_guesses": 0
             }
         },
+        "Alex Nylander": {
+            "team": "CGY",
+            "division": "Pacific",
+            "number": 93,
+            "nation": "CAN",
+            "age": 28,
+            "conference": "Western",
+            "id": 8479423,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Alex Ovechkin": {
             "team": "WSH",
             "division": "Metro",
@@ -690,8 +711,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 1
+                "X": 1,
+                "total_guesses": 2
             }
         },
         "Alex Tuch": {
@@ -706,13 +727,13 @@
                 "1": 0,
                 "2": 0,
                 "3": 0,
-                "4": 0,
+                "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 2,
+                "total_guesses": 3
             }
         },
         "Alex Turcotte": {
@@ -744,6 +765,27 @@
             "age": 25,
             "conference": "Western",
             "id": 8481568,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
+        "Alexander Holtz": {
+            "team": "VGK",
+            "division": "Pacific",
+            "number": 10,
+            "nation": "SWE",
+            "age": 24,
+            "conference": "Western",
+            "id": 8482125,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -921,8 +963,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 3
+                "X": 3,
+                "total_guesses": 4
             }
         },
         "Aliaksei Protas": {
@@ -1051,27 +1093,6 @@
                 "total_guesses": 0
             }
         },
-        "Andrei Kuzmenko": {
-            "team": "PIT",
-            "division": "Metro",
-            "number": 62,
-            "nation": "RUS",
-            "age": 30,
-            "conference": "Eastern",
-            "id": 8483808,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Andrei Svechnikov": {
             "team": "CAR",
             "division": "Metro",
@@ -1087,10 +1108,10 @@
                 "4": 0,
                 "5": 1,
                 "6": 0,
-                "7": 0,
+                "7": 1,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 2
+                "X": 1,
+                "total_guesses": 4
             }
         },
         "Andrei Vasilevskiy": {
@@ -1269,6 +1290,27 @@
             "age": 32,
             "conference": "Eastern",
             "id": 8476932,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
+        "Anton Blidh": {
+            "team": "NYR",
+            "division": "Metro",
+            "number": 25,
+            "nation": "SWE",
+            "age": 31,
+            "conference": "Eastern",
+            "id": 8477320,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -1509,8 +1551,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 2
+                "X": 3,
+                "total_guesses": 3
             }
         },
         "Arttu Hyry": {
@@ -1551,29 +1593,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Artur Akhtyamov": {
-            "team": "TOR",
-            "division": "Atlantic",
-            "number": 70,
-            "nation": "RUS",
-            "age": 25,
-            "conference": "Eastern",
-            "id": 8482515,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 1,
+                "total_guesses": 1
             }
         },
         "Arturs Silovs": {
@@ -1648,16 +1669,16 @@
             "conference": "Eastern",
             "id": 8479318,
             "results": {
-                "1": 0,
-                "2": 2,
-                "3": 0,
-                "4": 0,
+                "1": 1,
+                "2": 3,
+                "3": 2,
+                "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 9
             }
         },
         "Avery Hayes": {
@@ -1777,13 +1798,13 @@
                 "1": 0,
                 "2": 0,
                 "3": 0,
-                "4": 0,
+                "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 1,
+                "total_guesses": 2
             }
         },
         "Ben Chiarot": {
@@ -1896,7 +1917,7 @@
             "division": "Central",
             "number": 20,
             "nation": "USA",
-            "age": 34,
+            "age": 35,
             "conference": "Western",
             "id": 8476399,
             "results": {
@@ -1908,8 +1929,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 3
+                "X": 4,
+                "total_guesses": 5
             }
         },
         "Blake Lizotte": {
@@ -2070,14 +2091,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 2,
+                "3": 3,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 2,
-                "total_guesses": 4
+                "total_guesses": 5
             }
         },
         "Braden Schneider": {
@@ -2139,8 +2160,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 1
+                "X": 1,
+                "total_guesses": 2
             }
         },
         "Braeden Bowman": {
@@ -2395,27 +2416,6 @@
                 "total_guesses": 0
             }
         },
-        "Brendan Brisson": {
-            "team": "TOR",
-            "division": "Atlantic",
-            "number": 90,
-            "nation": "USA",
-            "age": 25,
-            "conference": "Eastern",
-            "id": 8482153,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Brendan Gallagher": {
             "team": "VAN",
             "division": "Pacific",
@@ -2487,27 +2487,6 @@
             "age": 41,
             "conference": "Western",
             "id": 8470613,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Brett Berard": {
-            "team": "MTL",
-            "division": "Atlantic",
-            "number": 37,
-            "nation": "USA",
-            "age": 24,
-            "conference": "Eastern",
-            "id": 8482132,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -2614,16 +2593,16 @@
             "conference": "Western",
             "id": 8478444,
             "results": {
-                "1": 0,
+                "1": 1,
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 0,
+                "5": 1,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 1,
+                "total_guesses": 3
             }
         },
         "Brock Faber": {
@@ -2643,8 +2622,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 2
+                "X": 3,
+                "total_guesses": 3
             }
         },
         "Brock Nelson": {
@@ -2660,12 +2639,12 @@
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 0,
+                "5": 1,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 2
+                "X": 3,
+                "total_guesses": 4
             }
         },
         "Bryan Rust": {
@@ -2731,27 +2710,6 @@
                 "total_guesses": 2
             }
         },
-        "Calle Rosen": {
-            "team": "STL",
-            "division": "Central",
-            "number": 43,
-            "nation": "SWE",
-            "age": 32,
-            "conference": "Western",
-            "id": 8480157,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Calum Ritchie": {
             "team": "NYI",
             "division": "Metro",
@@ -2760,27 +2718,6 @@
             "age": 21,
             "conference": "Eastern",
             "id": 8484221,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Calvin Pickard": {
-            "team": "MIN",
-            "division": "Central",
-            "number": 31,
-            "nation": "CAN",
-            "age": 34,
-            "conference": "Western",
-            "id": 8475717,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -3130,6 +3067,27 @@
                 "total_guesses": 0
             }
         },
+        "Chase Wouters": {
+            "team": "VAN",
+            "division": "Pacific",
+            "number": 21,
+            "nation": "CAN",
+            "age": 26,
+            "conference": "Western",
+            "id": 8481163,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Chris Kreider": {
             "team": "MTL",
             "division": "Atlantic",
@@ -3214,6 +3172,27 @@
                 "total_guesses": 0
             }
         },
+        "Clay Stevenson": {
+            "team": "WSH",
+            "division": "Metro",
+            "number": 33,
+            "nation": "CAN",
+            "age": 27,
+            "conference": "Eastern",
+            "id": 8483532,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Clayton Keller": {
             "team": "UTA",
             "division": "Central",
@@ -3225,14 +3204,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 1
+                "total_guesses": 2
             }
         },
         "Cody Ceci": {
@@ -3292,10 +3271,10 @@
                 "4": 0,
                 "5": 0,
                 "6": 0,
-                "7": 0,
+                "7": 1,
                 "8": 0,
                 "X": 0,
-                "total_guesses": 0
+                "total_guesses": 1
             }
         },
         "Cole Hutson": {
@@ -3348,27 +3327,6 @@
             "age": 28,
             "conference": "Western",
             "id": 8481043,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Cole McWard": {
-            "team": "TOR",
-            "division": "Atlantic",
-            "number": 82,
-            "nation": "USA",
-            "age": 25,
-            "conference": "Eastern",
-            "id": 8484287,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -3622,16 +3580,16 @@
             "conference": "Western",
             "id": 8484144,
             "results": {
-                "1": 1,
+                "1": 2,
                 "2": 1,
                 "3": 0,
-                "4": 0,
+                "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 0,
-                "total_guesses": 2
+                "total_guesses": 4
             }
         },
         "Connor Brown": {
@@ -3727,16 +3685,16 @@
             "conference": "Western",
             "id": 8478402,
             "results": {
-                "1": 0,
+                "1": 1,
                 "2": 0,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 2,
-                "total_guesses": 2
+                "total_guesses": 4
             }
         },
         "Connor McMichael": {
@@ -3895,16 +3853,16 @@
             "conference": "Western",
             "id": 8483445,
             "results": {
-                "1": 0,
-                "2": 0,
+                "1": 2,
+                "2": 1,
                 "3": 0,
                 "4": 0,
-                "5": 0,
-                "6": 0,
+                "5": 1,
+                "6": 1,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 3,
+                "total_guesses": 8
             }
         },
         "Daemon Hunt": {
@@ -4176,8 +4134,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 2,
+                "total_guesses": 2
             }
         },
         "David Jiricek": {
@@ -4185,7 +4143,7 @@
             "division": "Metro",
             "number": 5,
             "nation": "CZE",
-            "age": 22,
+            "age": 23,
             "conference": "Eastern",
             "id": 8483460,
             "results": {
@@ -4218,8 +4176,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 3
             }
         },
         "David Perron": {
@@ -4474,6 +4432,27 @@
                 "total_guesses": 0
             }
         },
+        "Dillon Boucher": {
+            "team": "CHI",
+            "division": "Central",
+            "number": 36,
+            "nation": "CAN",
+            "age": 29,
+            "conference": "Western",
+            "id": 8485554,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Dillon Dube": {
             "team": "STL",
             "division": "Central",
@@ -4579,6 +4558,27 @@
                 "total_guesses": 0
             }
         },
+        "Dominic James": {
+            "team": "TBL",
+            "division": "Atlantic",
+            "number": 17,
+            "nation": "USA",
+            "age": 24,
+            "conference": "Eastern",
+            "id": 8483752,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Dougie Hamilton": {
             "team": "NJD",
             "division": "Metro",
@@ -4613,12 +4613,12 @@
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 1,
-                "6": 0,
+                "5": 2,
+                "6": 1,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 1
+                "X": 4,
+                "total_guesses": 7
             }
         },
         "Drew Commesso": {
@@ -4761,11 +4761,11 @@
                 "3": 0,
                 "4": 0,
                 "5": 0,
-                "6": 0,
+                "6": 1,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 4,
+                "total_guesses": 5
             }
         },
         "Dylan DeMelo": {
@@ -4827,8 +4827,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 2
+                "X": 4,
+                "total_guesses": 4
             }
         },
         "Dylan Holloway": {
@@ -4848,8 +4848,8 @@
                 "6": 0,
                 "7": 2,
                 "8": 0,
-                "X": 4,
-                "total_guesses": 6
+                "X": 6,
+                "total_guesses": 8
             }
         },
         "Dylan Larkin": {
@@ -4866,11 +4866,11 @@
                 "3": 0,
                 "4": 0,
                 "5": 0,
-                "6": 0,
+                "6": 1,
                 "7": 0,
                 "8": 0,
                 "X": 0,
-                "total_guesses": 0
+                "total_guesses": 1
             }
         },
         "Dylan Samberg": {
@@ -5004,7 +5004,7 @@
             "division": "Atlantic",
             "number": 28,
             "nation": "SWE",
-            "age": 31,
+            "age": 32,
             "conference": "Eastern",
             "id": 8477496,
             "results": {
@@ -5033,12 +5033,12 @@
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 0,
+                "5": 1,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 3,
+                "total_guesses": 5
             }
         },
         "Elias Pettersson (D)": {
@@ -5167,27 +5167,6 @@
                 "total_guesses": 0
             }
         },
-        "Eric Pohlkamp": {
-            "team": "SJS",
-            "division": "Pacific",
-            "number": 48,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Western",
-            "id": 8484421,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Eric Robinson": {
             "team": "CAR",
             "division": "Metro",
@@ -5303,7 +5282,7 @@
             "id": 8474578,
             "results": {
                 "1": 0,
-                "2": 0,
+                "2": 1,
                 "3": 0,
                 "4": 1,
                 "5": 1,
@@ -5311,7 +5290,7 @@
                 "7": 0,
                 "8": 1,
                 "X": 1,
-                "total_guesses": 4
+                "total_guesses": 5
             }
         },
         "Esa Lindell": {
@@ -5388,14 +5367,14 @@
             "results": {
                 "1": 0,
                 "2": 1,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 4
             }
         },
         "Evan Rodrigues": {
@@ -5514,14 +5493,14 @@
             "results": {
                 "1": 1,
                 "2": 0,
-                "3": 1,
+                "3": 2,
                 "4": 0,
                 "5": 0,
-                "6": 0,
+                "6": 1,
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 3
+                "total_guesses": 5
             }
         },
         "Filip Gustavsson": {
@@ -5625,8 +5604,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 1,
+                "total_guesses": 1
             }
         },
         "Frank Vatrano": {
@@ -5793,8 +5772,8 @@
                 "6": 1,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 3
             }
         },
         "Gage Goncalves": {
@@ -5839,27 +5818,6 @@
                 "total_guesses": 0
             }
         },
-        "Gavin Brindley": {
-            "team": "COL",
-            "division": "Central",
-            "number": 54,
-            "nation": "USA",
-            "age": 22,
-            "conference": "Western",
-            "id": 8484149,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Gavin McKenna": {
             "team": "TOR",
             "division": "Atlantic",
@@ -5889,27 +5847,6 @@
             "age": 29,
             "conference": "Eastern",
             "id": 8478446,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Gregor Biber": {
-            "team": "UTA",
-            "division": "Central",
-            "number": 94,
-            "nation": "AUT",
-            "age": 20,
-            "conference": "Western",
-            "id": 8485010,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -6117,7 +6054,7 @@
             "division": "Pacific",
             "number": 92,
             "nation": "RUS",
-            "age": 20,
+            "age": 21,
             "conference": "Western",
             "id": 8484994,
             "results": {
@@ -6238,6 +6175,27 @@
                 "total_guesses": 0
             }
         },
+        "Isaac Howard": {
+            "team": "EDM",
+            "division": "Pacific",
+            "number": 53,
+            "nation": "USA",
+            "age": 22,
+            "conference": "Western",
+            "id": 8483455,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Isac Lundeström": {
             "team": "CBJ",
             "division": "Metro",
@@ -6311,15 +6269,15 @@
             "id": 8484984,
             "results": {
                 "1": 0,
-                "2": 0,
+                "2": 1,
                 "3": 0,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 3,
-                "total_guesses": 3
+                "X": 4,
+                "total_guesses": 5
             }
         },
         "Ivan Miroshnichenko": {
@@ -6522,14 +6480,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 1
+                "total_guesses": 2
             }
         },
         "Jack Hughes": {
@@ -6541,7 +6499,7 @@
             "conference": "Eastern",
             "id": 8481559,
             "results": {
-                "1": 2,
+                "1": 3,
                 "2": 3,
                 "3": 0,
                 "4": 0,
@@ -6549,8 +6507,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 7
+                "X": 3,
+                "total_guesses": 9
             }
         },
         "Jack McBain": {
@@ -6688,7 +6646,7 @@
             "conference": "Western",
             "id": 8481605,
             "results": {
-                "1": 0,
+                "1": 1,
                 "2": 0,
                 "3": 0,
                 "4": 0,
@@ -6697,28 +6655,7 @@
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 1
-            }
-        },
-        "Jacob Bernard-Docker": {
-            "team": "DET",
-            "division": "Atlantic",
-            "number": 25,
-            "nation": "CAN",
-            "age": 26,
-            "conference": "Eastern",
-            "id": 8480879,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
+                "total_guesses": 2
             }
         },
         "Jacob Fowler": {
@@ -6834,6 +6771,27 @@
             "age": 34,
             "conference": "Western",
             "id": 8475768,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
+        "Jagger Firkus": {
+            "team": "SEA",
+            "division": "Pacific",
+            "number": 57,
+            "nation": "CAN",
+            "age": 22,
+            "conference": "Western",
+            "id": 8483442,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -7072,10 +7030,10 @@
                 "4": 0,
                 "5": 0,
                 "6": 0,
-                "7": 0,
+                "7": 2,
                 "8": 0,
                 "X": 2,
-                "total_guesses": 2
+                "total_guesses": 4
             }
         },
         "Jake Walman": {
@@ -7111,13 +7069,13 @@
                 "1": 0,
                 "2": 0,
                 "3": 0,
-                "4": 0,
+                "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 3,
-                "total_guesses": 3
+                "X": 4,
+                "total_guesses": 5
             }
         },
         "Jakub Dobes": {
@@ -7246,6 +7204,27 @@
                 "total_guesses": 0
             }
         },
+        "Jani Nyman": {
+            "team": "SEA",
+            "division": "Pacific",
+            "number": 38,
+            "nation": "FIN",
+            "age": 22,
+            "conference": "Western",
+            "id": 8483497,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Jared McCann": {
             "team": "SEA",
             "division": "Pacific",
@@ -7263,8 +7242,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 4,
-                "total_guesses": 5
+                "X": 5,
+                "total_guesses": 6
             }
         },
         "Jared Spurgeon": {
@@ -7272,7 +7251,7 @@
             "division": "Central",
             "number": 46,
             "nation": "CAN",
-            "age": 36,
+            "age": 37,
             "conference": "Western",
             "id": 8474716,
             "results": {
@@ -7530,14 +7509,14 @@
             "results": {
                 "1": 1,
                 "2": 1,
-                "3": 1,
+                "3": 2,
                 "4": 2,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 6
+                "X": 2,
+                "total_guesses": 8
             }
         },
         "Jesper Wallstedt": {
@@ -7613,15 +7592,15 @@
             "id": 8483516,
             "results": {
                 "1": 0,
-                "2": 0,
+                "2": 1,
                 "3": 0,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 2,
+                "total_guesses": 3
             }
         },
         "Jiri Kulich": {
@@ -7893,8 +7872,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 2,
+                "total_guesses": 2
             }
         },
         "Johnathan Kovacevic": {
@@ -8412,14 +8391,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 1,
                 "7": 0,
                 "8": 0,
                 "X": 2,
-                "total_guesses": 3
+                "total_guesses": 4
             }
         },
         "Josh Norris": {
@@ -8477,12 +8456,12 @@
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 0,
+                "5": 1,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 0,
-                "total_guesses": 1
+                "total_guesses": 2
             }
         },
         "Justin Barron": {
@@ -8640,27 +8619,6 @@
             "age": 31,
             "conference": "Western",
             "id": 8477424,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Juuso Parssinen": {
-            "team": "NYR",
-            "division": "Metro",
-            "number": 71,
-            "nation": "FIN",
-            "age": 25,
-            "conference": "Eastern",
-            "id": 8481704,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -9042,24 +9000,24 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 1,
-                "4": 1,
+                "3": 2,
+                "4": 2,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 3
+                "total_guesses": 5
             }
         },
-        "Kirill Kirsanov": {
-            "team": "LAK",
+        "Kirill Kudryavtsev": {
+            "team": "VAN",
             "division": "Pacific",
-            "number": 78,
+            "number": 59,
             "nation": "RUS",
-            "age": 24,
+            "age": 22,
             "conference": "Western",
-            "id": 8482922,
+            "id": 8483467,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -9195,8 +9153,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 2,
+                "total_guesses": 2
             }
         },
         "Kyle Palmieri": {
@@ -9207,6 +9165,27 @@
             "age": 35,
             "conference": "Eastern",
             "id": 8475151,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
+        "Landon Slaggert": {
+            "team": "CHI",
+            "division": "Central",
+            "number": 84,
+            "nation": "USA",
+            "age": 24,
+            "conference": "Western",
+            "id": 8482172,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -9234,11 +9213,11 @@
                 "3": 0,
                 "4": 0,
                 "5": 0,
-                "6": 0,
+                "6": 1,
                 "7": 0,
                 "8": 1,
                 "X": 0,
-                "total_guesses": 1
+                "total_guesses": 2
             }
         },
         "Lars Eller": {
@@ -9325,6 +9304,27 @@
                 "total_guesses": 0
             }
         },
+        "Lenni Hameenaho": {
+            "team": "NJD",
+            "division": "Metro",
+            "number": 29,
+            "nation": "FIN",
+            "age": 22,
+            "conference": "Eastern",
+            "id": 8484177,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Leo Carlsson": {
             "team": "ANA",
             "division": "Pacific",
@@ -9336,14 +9336,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 1,
+                "3": 2,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 2
+                "total_guesses": 3
             }
         },
         "Leon Draisaitl": {
@@ -9356,7 +9356,7 @@
             "id": 8477934,
             "results": {
                 "1": 1,
-                "2": 0,
+                "2": 2,
                 "3": 0,
                 "4": 0,
                 "5": 0,
@@ -9364,7 +9364,7 @@
                 "7": 1,
                 "8": 0,
                 "X": 0,
-                "total_guesses": 2
+                "total_guesses": 4
             }
         },
         "Liam O'Brien": {
@@ -9462,14 +9462,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
-                "6": 2,
+                "6": 3,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 3
+                "X": 3,
+                "total_guesses": 7
             }
         },
         "Logan Cooley": {
@@ -9483,14 +9483,14 @@
             "results": {
                 "1": 0,
                 "2": 1,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 4
             }
         },
         "Logan Mailloux": {
@@ -9661,6 +9661,27 @@
                 "total_guesses": 0
             }
         },
+        "Lucas Mercuri": {
+            "team": "TBL",
+            "division": "Atlantic",
+            "number": 75,
+            "nation": "CAN",
+            "age": 24,
+            "conference": "Eastern",
+            "id": 8482518,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Lucas Raymond": {
             "team": "DET",
             "division": "Atlantic",
@@ -9762,8 +9783,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 3
             }
         },
         "Luke Schenn": {
@@ -10097,9 +10118,9 @@
                 "5": 1,
                 "6": 1,
                 "7": 1,
-                "8": 0,
-                "X": 1,
-                "total_guesses": 7
+                "8": 1,
+                "X": 2,
+                "total_guesses": 9
             }
         },
         "Marshall Rifai": {
@@ -10154,15 +10175,15 @@
             "id": 8480039,
             "results": {
                 "1": 0,
-                "2": 1,
+                "2": 2,
                 "3": 1,
                 "4": 2,
-                "5": 0,
+                "5": 1,
                 "6": 0,
                 "7": 1,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 6
+                "X": 3,
+                "total_guesses": 10
             }
         },
         "Martin Pospisil": {
@@ -10281,14 +10302,14 @@
             "results": {
                 "1": 1,
                 "2": 1,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 3
+                "total_guesses": 4
             }
         },
         "Mathieu Joseph": {
@@ -10386,14 +10407,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
-                "4": 1,
+                "3": 1,
+                "4": 2,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 3,
+                "total_guesses": 6
             }
         },
         "Matt Coronato": {
@@ -10522,27 +10543,6 @@
                 "total_guesses": 0
             }
         },
-        "Matt Savoie": {
-            "team": "EDM",
-            "division": "Pacific",
-            "number": 22,
-            "nation": "CAN",
-            "age": 22,
-            "conference": "Western",
-            "id": 8483512,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Matthew Kessel": {
             "team": "NYI",
             "division": "Metro",
@@ -10644,8 +10644,8 @@
                 "6": 1,
                 "7": 1,
                 "8": 1,
-                "X": 4,
-                "total_guesses": 11
+                "X": 5,
+                "total_guesses": 12
             }
         },
         "Matthew Tkachuk": {
@@ -10662,11 +10662,11 @@
                 "3": 2,
                 "4": 0,
                 "5": 0,
-                "6": 0,
+                "6": 1,
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 3
+                "total_guesses": 4
             }
         },
         "Matthew Wood": {
@@ -10762,16 +10762,16 @@
             "conference": "Western",
             "id": 8482665,
             "results": {
-                "1": 0,
+                "1": 2,
                 "2": 0,
                 "3": 0,
                 "4": 0,
                 "5": 0,
-                "6": 0,
+                "6": 1,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 2,
+                "total_guesses": 5
             }
         },
         "Matvei Gridin": {
@@ -10809,11 +10809,11 @@
                 "3": 0,
                 "4": 0,
                 "5": 1,
-                "6": 0,
+                "6": 1,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 5
+                "X": 3,
+                "total_guesses": 7
             }
         },
         "Maveric Lamoureux": {
@@ -10976,12 +10976,12 @@
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 0,
+                "5": 1,
                 "6": 0,
                 "7": 0,
                 "8": 1,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 4
             }
         },
         "Michael Brandsegg-Nygård": {
@@ -11055,27 +11055,6 @@
             "age": 27,
             "conference": "Eastern",
             "id": 8480022,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Michael Eyssimont": {
-            "team": "BOS",
-            "division": "Atlantic",
-            "number": 81,
-            "nation": "USA",
-            "age": 30,
-            "conference": "Eastern",
-            "id": 8479591,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -11182,16 +11161,16 @@
             "conference": "Eastern",
             "id": 8476459,
             "results": {
-                "1": 1,
+                "1": 4,
                 "2": 0,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 5,
+                "total_guesses": 10
             }
         },
         "Mikael Backlund": {
@@ -11207,12 +11186,12 @@
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 0,
+                "5": 1,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 2,
+                "total_guesses": 3
             }
         },
         "Mikael Granlund": {
@@ -11354,12 +11333,12 @@
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 1,
+                "5": 2,
                 "6": 0,
                 "7": 0,
-                "8": 0,
+                "8": 1,
                 "X": 1,
-                "total_guesses": 2
+                "total_guesses": 4
             }
         },
         "Miles Wood": {
@@ -11395,13 +11374,13 @@
                 "1": 0,
                 "2": 0,
                 "3": 0,
-                "4": 0,
-                "5": 0,
+                "4": 1,
+                "5": 1,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 1
+                "total_guesses": 3
             }
         },
         "Mitch Marner": {
@@ -11414,15 +11393,15 @@
             "id": 8478483,
             "results": {
                 "1": 0,
-                "2": 1,
+                "2": 2,
                 "3": 0,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 4
             }
         },
         "Mitchell Chaffee": {
@@ -11451,7 +11430,7 @@
             "division": "Central",
             "number": 36,
             "nation": "CAN",
-            "age": 27,
+            "age": 28,
             "conference": "Western",
             "id": 8480289,
             "results": {
@@ -11526,8 +11505,8 @@
                 "6": 1,
                 "7": 1,
                 "8": 0,
-                "X": 3,
-                "total_guesses": 5
+                "X": 4,
+                "total_guesses": 6
             }
         },
         "Moritz Seider": {
@@ -11545,10 +11524,10 @@
                 "4": 1,
                 "5": 0,
                 "6": 0,
-                "7": 0,
+                "7": 1,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 5
+                "total_guesses": 6
             }
         },
         "Nate Schmidt": {
@@ -11591,27 +11570,6 @@
                 "8": 0,
                 "X": 1,
                 "total_guesses": 2
-            }
-        },
-        "Nathan Walker": {
-            "team": "STL",
-            "division": "Central",
-            "number": 26,
-            "nation": "GBR",
-            "age": 32,
-            "conference": "Western",
-            "id": 8477573,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
             }
         },
         "Nazem Kadri": {
@@ -11835,14 +11793,14 @@
             "results": {
                 "1": 1,
                 "2": 0,
-                "3": 1,
+                "3": 2,
                 "4": 0,
                 "5": 1,
                 "6": 2,
                 "7": 2,
                 "8": 0,
                 "X": 3,
-                "total_guesses": 10
+                "total_guesses": 11
             }
         },
         "Nick Seeler": {
@@ -11875,16 +11833,16 @@
             "conference": "Eastern",
             "id": 8480018,
             "results": {
-                "1": 1,
-                "2": 0,
-                "3": 0,
-                "4": 0,
+                "1": 2,
+                "2": 1,
+                "3": 1,
+                "4": 2,
                 "5": 0,
                 "6": 0,
                 "7": 0,
-                "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "8": 1,
+                "X": 3,
+                "total_guesses": 10
             }
         },
         "Nico Daws": {
@@ -11922,32 +11880,11 @@
                 "3": 0,
                 "4": 0,
                 "5": 0,
-                "6": 0,
+                "6": 1,
                 "7": 0,
                 "8": 0,
                 "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Nico Myatovic": {
-            "team": "ANA",
-            "division": "Pacific",
-            "number": 48,
-            "nation": "CAN",
-            "age": 21,
-            "conference": "Western",
-            "id": 8484201,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
+                "total_guesses": 1
             }
         },
         "Nico Sturm": {
@@ -12065,7 +12002,7 @@
             "id": 8476453,
             "results": {
                 "1": 0,
-                "2": 0,
+                "2": 1,
                 "3": 1,
                 "4": 1,
                 "5": 0,
@@ -12073,7 +12010,7 @@
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 3
+                "total_guesses": 4
             }
         },
         "Nikita Nesterenko": {
@@ -12105,6 +12042,27 @@
             "age": 31,
             "conference": "Eastern",
             "id": 8477507,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
+        "Nikke Kokko": {
+            "team": "SEA",
+            "division": "Pacific",
+            "number": 39,
+            "nation": "FIN",
+            "age": 22,
+            "conference": "Western",
+            "id": 8483668,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -12150,14 +12108,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 0,
                 "7": 1,
                 "8": 0,
                 "X": 3,
-                "total_guesses": 4
+                "total_guesses": 5
             }
         },
         "Nikolas Matinpalo": {
@@ -12375,7 +12333,7 @@
             "division": "Metro",
             "number": 52,
             "nation": "USA",
-            "age": 34,
+            "age": 35,
             "conference": "Eastern",
             "id": 8478569,
             "results": {
@@ -12759,14 +12717,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
-                "4": 0,
+                "3": 1,
+                "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 1,
+                "total_guesses": 3
             }
         },
         "Paul Cotter": {
@@ -12979,6 +12937,27 @@
                 "total_guesses": 0
             }
         },
+        "Pierre Engvall": {
+            "team": "NYI",
+            "division": "Metro",
+            "number": 18,
+            "nation": "SWE",
+            "age": 30,
+            "conference": "Eastern",
+            "id": 8478115,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Pierre-Luc Dubois": {
             "team": "WSH",
             "division": "Metro",
@@ -13093,16 +13072,16 @@
             "conference": "Western",
             "id": 8480800,
             "results": {
-                "1": 0,
-                "2": 1,
+                "1": 1,
+                "2": 2,
                 "3": 0,
                 "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 3
+                "X": 2,
+                "total_guesses": 6
             }
         },
         "Quinton Byfield": {
@@ -13122,8 +13101,8 @@
                 "6": 1,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 4
+                "X": 3,
+                "total_guesses": 5
             }
         },
         "Radek Faksa": {
@@ -13227,8 +13206,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 4,
+                "total_guesses": 4
             }
         },
         "Rasmus Ristolainen": {
@@ -13332,8 +13311,29 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 3
+            }
+        },
+        "Riley Duran": {
+            "team": "BOS",
+            "division": "Atlantic",
+            "number": 62,
+            "nation": "USA",
+            "age": 24,
+            "conference": "Eastern",
+            "id": 8482213,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
             }
         },
         "Robert Thomas": {
@@ -13353,8 +13353,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 3
             }
         },
         "Roger McQueen": {
@@ -13395,8 +13395,8 @@
                 "6": 0,
                 "7": 1,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 1
+                "X": 2,
+                "total_guesses": 3
             }
         },
         "Roman Kantserov": {
@@ -13504,6 +13504,27 @@
                 "total_guesses": 0
             }
         },
+        "Ryan Chesley": {
+            "team": "WSH",
+            "division": "Metro",
+            "number": 41,
+            "nation": "USA",
+            "age": 22,
+            "conference": "Eastern",
+            "id": 8483430,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
         "Ryan Donato": {
             "team": "CHI",
             "division": "Central",
@@ -13583,9 +13604,9 @@
                 "5": 0,
                 "6": 0,
                 "7": 0,
-                "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "8": 1,
+                "X": 2,
+                "total_guesses": 4
             }
         },
         "Ryan Lindgren": {
@@ -13684,13 +13705,13 @@
                 "1": 0,
                 "2": 0,
                 "3": 1,
-                "4": 0,
+                "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 4
             }
         },
         "Ryan O'Reilly": {
@@ -13704,14 +13725,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
+                "3": 1,
                 "4": 0,
                 "5": 0,
                 "6": 1,
                 "7": 0,
-                "8": 0,
-                "X": 2,
-                "total_guesses": 3
+                "8": 1,
+                "X": 4,
+                "total_guesses": 7
             }
         },
         "Ryan Poehling": {
@@ -14016,27 +14037,6 @@
             "age": 28,
             "conference": "Western",
             "id": 8479351,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
-        "Sammy Blais": {
-            "team": "OTT",
-            "division": "Atlantic",
-            "number": 79,
-            "nation": "CAN",
-            "age": 30,
-            "conference": "Eastern",
-            "id": 8478104,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -14374,16 +14374,16 @@
             "conference": "Eastern",
             "id": 8478427,
             "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
+                "1": 4,
+                "2": 1,
+                "3": 2,
+                "4": 2,
+                "5": 1,
+                "6": 1,
                 "7": 1,
                 "8": 0,
                 "X": 2,
-                "total_guesses": 3
+                "total_guesses": 14
             }
         },
         "Sebastian Cossa": {
@@ -14613,8 +14613,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 4,
+                "total_guesses": 4
             }
         },
         "Sidney Crosby": {
@@ -14626,7 +14626,7 @@
             "conference": "Eastern",
             "id": 8471675,
             "results": {
-                "1": 0,
+                "1": 1,
                 "2": 0,
                 "3": 1,
                 "4": 1,
@@ -14635,7 +14635,7 @@
                 "7": 0,
                 "8": 0,
                 "X": 3,
-                "total_guesses": 5
+                "total_guesses": 6
             }
         },
         "Simon Benoit": {
@@ -14879,7 +14879,7 @@
             "id": 8479420,
             "results": {
                 "1": 1,
-                "2": 0,
+                "2": 1,
                 "3": 0,
                 "4": 0,
                 "5": 2,
@@ -14887,7 +14887,7 @@
                 "7": 0,
                 "8": 0,
                 "X": 0,
-                "total_guesses": 3
+                "total_guesses": 4
             }
         },
         "Tanner Jeannot": {
@@ -15094,10 +15094,10 @@
                 "4": 1,
                 "5": 0,
                 "6": 0,
-                "7": 0,
+                "7": 1,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 3
+                "X": 3,
+                "total_guesses": 5
             }
         },
         "Tim Washe": {
@@ -15137,9 +15137,9 @@
                 "5": 0,
                 "6": 1,
                 "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 1
+                "8": 1,
+                "X": 2,
+                "total_guesses": 4
             }
         },
         "Timothy Liljegren": {
@@ -15196,13 +15196,13 @@
                 "1": 0,
                 "2": 0,
                 "3": 0,
-                "4": 0,
+                "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 3,
-                "total_guesses": 3
+                "X": 4,
+                "total_guesses": 5
             }
         },
         "Tomas Hertl": {
@@ -15281,12 +15281,12 @@
                 "2": 0,
                 "3": 0,
                 "4": 1,
-                "5": 1,
+                "5": 2,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 4
+                "X": 3,
+                "total_guesses": 6
             }
         },
         "Travis Mitchell": {
@@ -15404,15 +15404,15 @@
             "id": 8481533,
             "results": {
                 "1": 3,
-                "2": 0,
+                "2": 1,
                 "3": 0,
                 "4": 0,
-                "5": 0,
+                "5": 1,
                 "6": 0,
                 "7": 0,
                 "8": 0,
                 "X": 0,
-                "total_guesses": 3
+                "total_guesses": 5
             }
         },
         "Trevor van Riemsdyk": {
@@ -15646,27 +15646,6 @@
                 "total_guesses": 0
             }
         },
-        "Tyler Boucher": {
-            "team": "OTT",
-            "division": "Atlantic",
-            "number": 54,
-            "nation": "USA",
-            "age": 23,
-            "conference": "Eastern",
-            "id": 8482674,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
-            }
-        },
         "Tyler Kleven": {
             "team": "OTT",
             "division": "Atlantic",
@@ -15696,6 +15675,27 @@
             "age": 36,
             "conference": "Western",
             "id": 8474574,
+            "results": {
+                "1": 0,
+                "2": 0,
+                "3": 0,
+                "4": 0,
+                "5": 0,
+                "6": 0,
+                "7": 0,
+                "8": 0,
+                "X": 0,
+                "total_guesses": 0
+            }
+        },
+        "Tyler Pitlick": {
+            "team": "MIN",
+            "division": "Central",
+            "number": 19,
+            "nation": "USA",
+            "age": 35,
+            "conference": "Western",
+            "id": 8475752,
             "results": {
                 "1": 0,
                 "2": 0,
@@ -15928,16 +15928,16 @@
             "conference": "Western",
             "id": 8481617,
             "results": {
-                "1": 0,
+                "1": 3,
                 "2": 0,
                 "3": 0,
-                "4": 0,
+                "4": 1,
                 "5": 0,
-                "6": 0,
+                "6": 1,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
+                "X": 2,
+                "total_guesses": 7
             }
         },
         "Victor Eklund": {
@@ -16287,14 +16287,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
+                "3": 1,
+                "4": 1,
+                "5": 1,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 2
+                "X": 3,
+                "total_guesses": 6
             }
         },
         "Will Smith": {
@@ -16306,16 +16306,16 @@
             "conference": "Western",
             "id": 8484227,
             "results": {
-                "1": 1,
-                "2": 0,
+                "1": 2,
+                "2": 1,
                 "3": 0,
                 "4": 0,
-                "5": 0,
+                "5": 1,
                 "6": 1,
                 "7": 0,
                 "8": 0,
                 "X": 1,
-                "total_guesses": 3
+                "total_guesses": 6
             }
         },
         "William Carrier": {
@@ -16398,29 +16398,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 1
-            }
-        },
-        "William Trudeau": {
-            "team": "NSH",
-            "division": "Central",
-            "number": 85,
-            "nation": "CAN",
-            "age": 24,
-            "conference": "Western",
-            "id": 8482806,
-            "results": {
-                "1": 0,
-                "2": 0,
-                "3": 0,
-                "4": 0,
-                "5": 0,
-                "6": 0,
-                "7": 0,
-                "8": 0,
-                "X": 0,
-                "total_guesses": 0
+                "X": 2,
+                "total_guesses": 2
             }
         },
         "William Wallinder": {
@@ -16461,8 +16440,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 0,
-                "total_guesses": 1
+                "X": 2,
+                "total_guesses": 3
             }
         },
         "Wyatt Kaiser": {
@@ -16692,8 +16671,8 @@
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 2,
-                "total_guesses": 2
+                "X": 3,
+                "total_guesses": 3
             }
         },
         "Zach Metsa": {
@@ -16730,12 +16709,12 @@
                 "2": 0,
                 "3": 0,
                 "4": 0,
-                "5": 1,
+                "5": 2,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 1,
-                "total_guesses": 2
+                "X": 2,
+                "total_guesses": 4
             }
         },
         "Zach Whitecloud": {
@@ -16743,7 +16722,7 @@
             "division": "Pacific",
             "number": 28,
             "nation": "CAN",
-            "age": 29,
+            "age": 30,
             "conference": "Western",
             "id": 8480727,
             "results": {
@@ -16854,14 +16833,14 @@
             "results": {
                 "1": 0,
                 "2": 0,
-                "3": 0,
-                "4": 0,
+                "3": 1,
+                "4": 1,
                 "5": 0,
                 "6": 0,
                 "7": 0,
                 "8": 0,
-                "X": 3,
-                "total_guesses": 3
+                "X": 4,
+                "total_guesses": 6
             }
         },
         "Zeev Buium": {
@@ -16917,16 +16896,13 @@
         "Alexis Lafrenière",
         "Andrei Svechnikov",
         "Artemi Panarin",
-        "Auston Matthews",
         "Brayden Point",
         "Brock Faber",
         "Cale Makar",
         "Clayton Keller",
         "Cole Caufield",
         "Connor Bedard",
-        "Cutter Gauthier",
         "David Pastrnak",
-        "Drake Batherson",
         "Dylan Guenther",
         "Dylan Larkin",
         "Elias Pettersson",
@@ -16958,14 +16934,12 @@
         "Mark Scheifele",
         "Matt Boldy",
         "Matthew Tkachuk",
-        "Matty Beniers",
         "Matvei Michkov",
         "Mika Zibanejad",
         "Mikko Rantanen",
         "Miro Heiskanen",
         "Mitch Marner",
         "Nathan MacKinnon",
-        "Nick Suzuki",
         "Nikita Kucherov",
         "Nikolaj Ehlers",
         "Patrick Kane",
@@ -16977,7 +16951,6 @@
         "Ryan Nugent-Hopkins",
         "Ryan O'Reilly",
         "Sam Reinhart",
-        "Sebastian Aho",
         "Seth Jarvis",
         "Shea Theodore",
         "Sidney Crosby",
@@ -17007,9 +16980,10 @@
         "Roman Josi",
         "Timo Meier",
         "Vasily Podkolzin",
-        "Will Cuylle"
+        "Will Cuylle",
+        "Jimmy Snuggerud"
     ],
-    "daily_name": "Brad Marchand",
+    "daily_name": "Matty Beniers",
     "daily_history": {
         "1": "Erik Karlsson",
         "2": "Matthew Schaefer",
@@ -17028,7 +17002,14 @@
         "15": "Dylan Holloway",
         "16": "Quinton Byfield",
         "17": "Morgan Rielly",
-        "18": "Brad Marchand"
+        "18": "Brad Marchand",
+        "19": "Dylan Cozens",
+        "20": "Cutter Gauthier",
+        "21": "Sebastian Aho",
+        "22": "Drake Batherson",
+        "23": "Auston Matthews",
+        "24": "Nick Suzuki",
+        "25": "Matty Beniers"
     },
     "video_sources": {
         "Adam Fantilli": {
